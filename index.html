@@ -1016,7 +1016,9 @@
         document.getElementById('theory-content').innerHTML = task.tip;
         document.getElementById('task-counter').innerText = `Задача ${idx + 1} из ${topicData.tasks.length}`;
         document.getElementById('task-question').innerHTML = task.q;
-        
+        document.getElementById('theory-content').style.display = 'none';
+document.querySelector('.theory-toggle').innerText = '📖 Показать шпаргалку к этой задаче';
+     
         const input = document.getElementById('user-answer');
         const feedback = document.getElementById('feedback-box');
 
